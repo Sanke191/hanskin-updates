@@ -1,1 +1,1 @@
-{"versionCode":5,"versionName":"0.5","apkUrl":"https://raw.githubusercontent.com/Sanke191/hanskin-updates/main/HanSkinCluster-v0.5.apk.b64","notes":"黑武士龙鳞壁纸版，在线更新已启用：以后在车机设置页点检查更新即可，不用再拷U盘。"}
+{"versionCode":6,"versionName":"0.6","apkUrl":"https://raw.githubusercontent.com/Sanke191/hanskin-updates/main/HanSkinCluster-v0.6.apk.b64","notes":"v0.6：修复行驶中中央车速不动（GPS定位授权后自动生效，设置页有授权按钮）；功率读不到时不再显示占位符，界面更干净；诊断信息精简。"}
